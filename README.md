@@ -1,5 +1,5 @@
-<!-- Player installation and configuration for the Plasma Burster Performance Pak. -->
-# 贯穿爆破帧数优化 · Plasma Burster Performance
+<!-- Player guide for Plasma Burster FPS Optimization. -->
+# Plasma Burster FPS Optimization · 贯穿爆破帧数优化
 
 ![贯穿爆破帧数优化封面，原版与性能档对照](docs/images/cover.png)
 
@@ -9,8 +9,8 @@
 
 ## 安装与切换
 
-1. 从 [GitHub Releases](https://github.com/LostPatrol/PlasmaBursterPerformance/releases/latest) 下载 `PlasmaBursterPerformance-1.0.0.zip`，直接在 [MintCat](https://www.mintcat.work/docs/) 中添加为本地模组并应用。
-2. 如需切换档位，启用 [Mod Hub](https://mod.io/g/drg/m/mod-hub)，在空间站按默认的 **H**，打开 **Plasma Burster Performance → Presets**。
+1. 从 [GitHub Releases](https://github.com/LostPatrol/PlasmaBursterFPSOptimization/releases/latest) 下载安装 ZIP，直接在 [MintCat](https://www.mintcat.work/docs/) 中添加为本地模组并应用。
+2. 如需切换档位，启用 [Mod Hub](https://mod.io/g/drg/m/mod-hub)，在空间站按默认的 **H**，打开 **Plasma Burster FPS Optimization → Presets**。v1.0.0 的菜单项名称为 **Plasma Burster Performance**。
 3. 拖动滑杆选择档位。松开后自动保存，应用于新发射的贯穿弹。设置页随游戏语言在简体中文与英文之间切换。
 
 ![游戏内 Mod Hub 档位滑杆和六档说明](docs/images/mod-hub-settings.jpg)
@@ -30,4 +30,4 @@
 
 Client-side FPS optimization for the Hurricane's **Plasma Burster Missiles** overclock. The default **Performance** preset disables the impact particle lights and rocket flight lights while keeping the particles, trails, and sounds. Damage and guidance use the game's original behavior.
 
-Download the ZIP from [GitHub Releases](https://github.com/LostPatrol/PlasmaBursterPerformance/releases/latest) and add it as a local mod in MintCat. With [Mod Hub](https://mod.io/g/drg/m/mod-hub) enabled, press **H** on the Space Rig and open **Plasma Burster Performance → Presets**. Choose from six settings, from Original to iGPU. The preset saves on release and applies to newly fired missiles. Other mods that replace the same projectile blueprint may conflict.
+Download the ZIP from [GitHub Releases](https://github.com/LostPatrol/PlasmaBursterFPSOptimization/releases/latest) and add it as a local mod in MintCat. With [Mod Hub](https://mod.io/g/drg/m/mod-hub) enabled, press **H** on the Space Rig and open **Plasma Burster FPS Optimization → Presets**. In v1.0.0, the menu entry is **Plasma Burster Performance**. Choose from six settings, from Original to iGPU. The preset saves on release and applies to newly fired missiles. Other mods that replace the same projectile blueprint may conflict.
