@@ -31,3 +31,9 @@
 Client-side FPS optimization for the Hurricane's **Plasma Burster Missiles** overclock. The default **Performance** preset disables the impact particle lights and rocket flight lights while keeping the particles, trails, and sounds. Damage and guidance use the game's original behavior.
 
 Download the ZIP from [GitHub Releases](https://github.com/LostPatrol/PlasmaBursterFPSOptimization/releases/latest) and add it as a local mod in MintCat. With [Mod Hub](https://mod.io/g/drg/m/mod-hub) enabled, press **H** on the Space Rig and open **Plasma Burster FPS Optimization → Presets**. In v1.0.0, the menu entry is **Plasma Burster Performance**. Choose from six settings, from Original to iGPU. The preset saves on release and applies to newly fired missiles. Other mods that replace the same projectile blueprint may conflict.
+
+![In-game Mod Hub settings with the six English presets](docs/images/mod-hub-settings-en.jpg)
+
+## Build from source · 从源码构建
+
+See [Building the mod](docs/build.md) for prerequisites, build commands, and the source layout.
