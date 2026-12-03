@@ -1,6 +1,10 @@
 <!-- Player guide for Plasma Burster FPS Optimization. -->
 # Plasma Burster FPS Optimization · 贯穿爆破帧数优化
 
+[![最新版本](https://img.shields.io/github/v/release/LostPatrol/PlasmaBursterFPSOptimization?label=release&color=58a6ff&logo=github)](https://github.com/LostPatrol/PlasmaBursterFPSOptimization/releases/latest)
+[![GitHub 星标](https://img.shields.io/github/stars/LostPatrol/PlasmaBursterFPSOptimization?style=flat&label=GitHub%20stars&color=2ea043)](https://github.com/LostPatrol/PlasmaBursterFPSOptimization/stargazers)
+[![mod.io 订阅入口](https://img.shields.io/badge/mod.io-subscribe-00b0b9)](https://mod.io/g/drg/m/plasma-burster-fps-optimization)
+
 ![贯穿爆破帧数优化封面，原版与性能档对照](docs/images/cover.png)
 
 《深岩银河》飓风「贯穿爆破」的客户端画面优化，缓解多枚火箭在近距离反复贯穿目标时的掉帧。默认「性能」档关闭命中粒子灯光和火箭弹飞行灯光，保留粒子效果、弹道和音效。档位只调整本地视觉效果，伤害和制导沿用原版。
